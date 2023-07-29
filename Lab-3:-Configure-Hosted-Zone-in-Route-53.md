@@ -11,3 +11,9 @@
 ## Default page to the newly created Hosted Zone
 
 ![image](https://github.com/himanshumudgal080/Point-Domain-Name-To-Site/assets/114263417/ddacf894-cd1e-4b81-9c2f-e5d3f6314a82)
+
+## Copy the Name Server records from Route 53 Hosted Zone and update them inside the Custom Domain option of your Domain Hosting site
+
+![image](https://github.com/himanshumudgal080/Point-Domain-Name-To-Site/assets/114263417/6985569d-ac69-4efd-8f0b-643eb4fa5f10)
+
+![image](https://github.com/himanshumudgal080/Point-Domain-Name-To-Site/assets/114263417/3d756fd5-bdad-4a3a-bbf7-f6784b2b6a98)
