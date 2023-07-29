@@ -1,0 +1,1 @@
+Lab 4: Create SSL Certificate using Certificate Manager and Create Record in Route 53
