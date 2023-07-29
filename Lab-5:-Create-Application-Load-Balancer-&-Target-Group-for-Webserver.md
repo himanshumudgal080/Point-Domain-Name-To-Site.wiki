@@ -38,4 +38,13 @@
 
 ![image](https://github.com/himanshumudgal080/Point-Domain-Name-To-Site/assets/114263417/5523f273-1ac9-4bdd-b6de-84c92132ffdb)
 
-![image](https://github.com/himanshumudgal080/Point-Domain-Name-To-Site/assets/114263417/b62886c1-f0b1-4467-a993-df7da3f96941)
+![image](https://github.com/himanshumudgal080/Point-Domain-Name-To-Site/assets/114263417/f53a3adc-311b-4cf9-8fa3-e4635c1fa3f2)
+
+## Once the DNS is working for Http (80) listener, we can update the listener and add the Https (443) rule too.
+
+![image](https://github.com/himanshumudgal080/Point-Domain-Name-To-Site/assets/114263417/3660f4ef-dabd-43c3-a6b8-04b2f8d18153)
+
+## Select the issued SSL Certificate for the Https configuration
+
+![image](https://github.com/himanshumudgal080/Point-Domain-Name-To-Site/assets/114263417/5f141460-fabe-4b81-a597-a1227da1e385)
+
