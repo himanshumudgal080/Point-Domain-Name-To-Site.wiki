@@ -7,8 +7,8 @@
 ![image](https://github.com/himanshumudgal080/Point-Domain-Name-To-Site/assets/114263417/f752625e-6860-42a2-bbbd-85601401b4ee)
 
 ## Now verify the domain by hitting the DNS
-www.deltamudgal.com
-http://deltamudgal.com
-https://deltamudgal.com
+www.deltamudgal.online
+http://deltamudgal.online
+https://deltamudgal.online
 
 ![image](https://github.com/himanshumudgal080/Point-Domain-Name-To-Site/assets/114263417/e944375c-8fbd-46dd-b356-75aae1434ce9)
