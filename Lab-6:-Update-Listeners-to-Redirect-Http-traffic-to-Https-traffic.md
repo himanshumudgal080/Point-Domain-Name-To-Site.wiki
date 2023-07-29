@@ -1,1 +1,0 @@
-Lab 6: Update Listeners to Redirect Http traffic to Https traffic
